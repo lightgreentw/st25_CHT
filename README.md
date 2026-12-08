@@ -1,8 +1,8 @@
 # Star Trek 25th Anniversary 星艦迷航記25週年紀念 正體中文化 (光碟語音加強版)
 <img src=".\ST25CHT_000.png" width="80%">
+  <p style="font-size: 12px;">中文字型： 獅尾德魯納黑體， 英文字型：Final Frontier Old Style</p>
 
-  
-**中文化字幕、資源檔等套件請進入下載頁面** </br>
+**中文化字幕、資源檔等套件請進入下載頁面** 
 **https://github.com/lightgreentw/st25_CHT/releases**
 
 ## 概述
@@ -123,6 +123,8 @@ $\color{red}{以下提到的作業系統僅是安裝過程，遊戲仍需要在 
     </td>
   </tr>
 </table>
+
+  - 中文字型：夜照飛點陣字型15x15、馬路口圓體、精品點陣體9x9
 
 ---
 
@@ -535,18 +537,19 @@ $\color{red}{以下提到的作業系統僅是安裝過程，遊戲仍需要在 
 ---
 
 ## 已知問題
-1. 部分翻譯仍然維持英文有兩種原因，一種是對照表沒有擷取到，另一種是字數有誤
-2. ini中關於調整速度的部分仍在測試中，可以透過參數開關
+  測試過官方販售光碟版及GOG版，其他版本不確定是否適用中文套件，但磁片版一定不能使用中文套件。
+
 
 ---
 
 ## Acknowledgements
-- Interplay Productions 開發 Star Trek 25th Anniversary
+- Interplay Productions 開發 Star Trek 25th Anniversary 
 - [夜照飛點陣字型15x15](https://github.com/scott0107000/Nightgazer-Bitmap) 作者:Luke036 
 - [精品點陣體9×9](https://github.com/scott0107000/BoutiqueBitmap9x9) 作者:Luke036  
 - [教育部楷書](https://language.moe.gov.tw/material/info?m=9fe3fe82-8bbf-44c0-961d-873ea079e284) 作者:中華民國教育部 
 - [馬路口圓體](https://github.com/max32002/maruko-gothic) 作者:max32002 
 - [獅尾德魯納黑體](https://github.com/max32002/swei-del-luna-sans) 作者:max32002
+- [Final Frontier Old Style] 作者:Allen R. Walden
 
 ---
 
